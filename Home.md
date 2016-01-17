@@ -1,8 +1,3 @@
-
-Home Appliance
-
-Wattage
-
 Broiler	1,400
 Refrigerator / Freezer	600-800
 Electric Furnace	5,000-25,000
@@ -28,6 +23,8 @@ Personal Computer	500-2,000
  
 
 This is just approximate wattage table. You need to rely on this table to calculate the amount of electricity of your household appliances. From there, you will acquire an appropriate generator.
+
+Ex: [10000 watt generator](http://buygeneratoronline.com/10000-watt-generator/)
 
 If you still keep your household appliances instructioins. Just read it to find the wattage. It would be more accurate this table.
 
